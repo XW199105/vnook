@@ -1,0 +1,862 @@
+{
+  "id": "proj_cxrhmt313e",
+  "schemaVersion": 1,
+  "name": "雾港来信（示例）",
+  "author": "示例作者",
+  "synopsis": "雾季的港口，一封没有署名的信和一枚黄铜钥匙，把你带到街角的旧书店。老人、第二封信、码头的末班船——勇气与选择，会决定你听到哪个版本的真相。",
+  "coverAssetId": null,
+  "startNodeId": "node_pk949ucu2b",
+  "createdAt": 1796101678982,
+  "updatedAt": 1796101763496,
+  "chapters": [
+    {
+      "id": "chap_31f9w2av0t",
+      "name": "第一章 · 雾港",
+      "intro": "海雾漫上岸，你在信箱里发现一封没有署名的信。",
+      "description": "开场收信 → 读信 → 获得钥匙 → 灯下选择 → 书店/回家 → 第一章尾声 → 章节节点进入第二章。",
+      "coverAssetId": null,
+      "entryNodeId": "node_pk949ucu2b",
+      "unlockCondition": null,
+      "nodes": [
+        {
+          "id": "node_pk949ucu2b",
+          "type": "story",
+          "name": "开场",
+          "note": "",
+          "x": 80,
+          "y": 80,
+          "pages": [
+            {
+              "id": "page_jg6w627817",
+              "assetId": null,
+              "text": "雾从港口漫上来，路灯在雾里晕成一团。你沿着石阶往家走，鞋底沾了潮气。",
+              "style": {
+                "bold": false,
+                "italic": false
+              }
+            },
+            {
+              "id": "page_t25kg1j5fn",
+              "assetId": null,
+              "text": "信箱里躺着一封没有署名的信，纸边被雾气泡得发软，像是放了很久。",
+              "style": {
+                "bold": false,
+                "italic": false
+              }
+            }
+          ],
+          "choices": [],
+          "exits": [
+            {
+              "id": "exit_3xi7d8zfe1",
+              "to": "node_wrb9xlk8r6",
+              "condition": null
+            }
+          ],
+          "onEnter": [],
+          "onLeave": []
+        },
+        {
+          "id": "node_wrb9xlk8r6",
+          "type": "story",
+          "name": "读信",
+          "note": "",
+          "x": 420,
+          "y": 80,
+          "pages": [
+            {
+              "id": "page_9ewijyajyk",
+              "assetId": null,
+              "text": "信里只有一行字：「灯亮着的时候，来找我。」落款处空着，只画了一盏小灯。",
+              "style": {
+                "bold": false,
+                "italic": false
+              }
+            },
+            {
+              "id": "page_3plwrs5uk5",
+              "assetId": null,
+              "text": "信封里还落下一枚黄铜钥匙，齿口被磨得发亮，柄上刻着一只小船。",
+              "style": {
+                "bold": false,
+                "italic": false
+              }
+            },
+            {
+              "id": "page_xv0dz9nfz3",
+              "assetId": null,
+              "text": "你把钥匙攥在手心。街口那家旧书店的灯，今晚似乎格外亮。",
+              "style": {
+                "bold": false,
+                "italic": false
+              }
+            }
+          ],
+          "choices": [],
+          "exits": [
+            {
+              "id": "exit_0cubpdiky4",
+              "to": "node_8wf95uuev5",
+              "condition": null
+            }
+          ],
+          "onEnter": [],
+          "onLeave": []
+        },
+        {
+          "id": "node_q4t4ros7bd",
+          "type": "number",
+          "name": "数字 1",
+          "note": "",
+          "x": 320,
+          "y": 440,
+          "pages": [],
+          "choices": [],
+          "exits": [],
+          "onEnter": [],
+          "onLeave": [],
+          "value": 1
+        },
+        {
+          "id": "node_8wf95uuev5",
+          "type": "store",
+          "name": "获得黄铜钥匙",
+          "note": "",
+          "x": 760,
+          "y": 80,
+          "pages": [],
+          "choices": [],
+          "exits": [
+            {
+              "id": "exit_7vik47sf5r",
+              "to": "node_w8eydg6c4j",
+              "condition": null
+            }
+          ],
+          "onEnter": [],
+          "onLeave": [],
+          "variableId": "var_dynwvtmanf",
+          "valueInput": "node_q4t4ros7bd"
+        },
+        {
+          "id": "node_w8eydg6c4j",
+          "type": "story",
+          "name": "灯下",
+          "note": "",
+          "x": 1080,
+          "y": 80,
+          "pages": [
+            {
+              "id": "page_wd84g3dd2i",
+              "assetId": null,
+              "text": "街口的旧书店还亮着一盏灯，玻璃门后有人在整理书架。你想起信上的话，在门口停下。",
+              "style": {
+                "bold": false,
+                "italic": false
+              }
+            }
+          ],
+          "choices": [
+            {
+              "id": "choice_a2zlgf6hqr",
+              "text": "推门进去",
+              "exitId": "exit_5uc3kvi1ne",
+              "showCondition": null,
+              "enableCondition": null,
+              "events": []
+            },
+            {
+              "id": "choice_wfqckuaw7t",
+              "text": "转身回家",
+              "exitId": "exit_hp0t9scilo",
+              "showCondition": null,
+              "enableCondition": null,
+              "events": []
+            }
+          ],
+          "exits": [
+            {
+              "id": "exit_5uc3kvi1ne",
+              "to": "node_yenxwxpm87",
+              "condition": null,
+              "label": "推门进去"
+            },
+            {
+              "id": "exit_hp0t9scilo",
+              "to": "node_0isdenndg3",
+              "condition": null,
+              "label": "转身回家"
+            }
+          ],
+          "onEnter": [],
+          "onLeave": []
+        },
+        {
+          "id": "node_0isdenndg3",
+          "type": "story",
+          "name": "回家",
+          "note": "",
+          "x": 1420,
+          "y": 80,
+          "pages": [
+            {
+              "id": "page_ztbk3z8c9c",
+              "assetId": null,
+              "text": "你转身往回走。雾把身后的灯推得很远，钥匙在口袋里轻轻碰着门框。",
+              "style": {
+                "bold": false,
+                "italic": false
+              }
+            },
+            {
+              "id": "page_i6k5ugmls9",
+              "assetId": null,
+              "text": "家里没有开灯。你把信压在茶杯下面，听见港口传来一声很长的汽笛。",
+              "style": {
+                "bold": false,
+                "italic": false
+              }
+            }
+          ],
+          "choices": [],
+          "exits": [
+            {
+              "id": "exit_jy48hb33vh",
+              "to": "node_5esv4npzmv",
+              "condition": null
+            }
+          ],
+          "onEnter": [],
+          "onLeave": []
+        },
+        {
+          "id": "node_5op795yeyk",
+          "type": "story",
+          "name": "书店",
+          "note": "",
+          "x": 440,
+          "y": 80,
+          "pages": [
+            {
+              "id": "page_1kniib4dpt",
+              "assetId": null,
+              "text": "你推门进去，门上的铜铃响了一声。",
+              "style": {
+                "bold": false,
+                "italic": false
+              }
+            },
+            {
+              "id": "page_6hfl51vdpm",
+              "assetId": null,
+              "text": "老人从书架后抬起头：「你终于来了。」他看了看你手里的钥匙，没有伸手。",
+              "style": {
+                "bold": false,
+                "italic": false
+              }
+            }
+          ],
+          "choices": [
+            {
+              "id": "choice_qiwir29yir",
+              "text": "问他信是谁写的",
+              "exitId": "exit_rios01emwd",
+              "showCondition": null,
+              "enableCondition": null,
+              "events": []
+            },
+            {
+              "id": "choice_ftncaq099i",
+              "text": "什么也不问",
+              "exitId": "exit_edw3wrul27",
+              "showCondition": null,
+              "enableCondition": null,
+              "events": []
+            }
+          ],
+          "exits": [
+            {
+              "id": "exit_rios01emwd",
+              "to": "node_ko3dzltr7",
+              "condition": null,
+              "label": "问他信是谁写的"
+            },
+            {
+              "id": "exit_edw3wrul27",
+              "to": "node_5esv4npzmv",
+              "condition": null,
+              "label": "什么也不问"
+            }
+          ],
+          "onEnter": [],
+          "onLeave": [],
+          "groupId": "group_9ic96un8g0"
+        },
+        {
+          "id": "node_mumwc3pftu",
+          "type": "variable",
+          "name": "变量：勇气",
+          "note": "",
+          "x": 540,
+          "y": 440,
+          "pages": [],
+          "choices": [],
+          "exits": [],
+          "onEnter": [],
+          "onLeave": [],
+          "variableId": "var_fgjrg4vp1s"
+        },
+        {
+          "id": "node_2x0i5j674v",
+          "type": "number",
+          "name": "数字 1",
+          "note": "",
+          "x": 780,
+          "y": 440,
+          "pages": [],
+          "choices": [],
+          "exits": [],
+          "onEnter": [],
+          "onLeave": [],
+          "value": 1
+        },
+        {
+          "id": "node_rxnaaojdvx",
+          "type": "operation",
+          "name": "勇气 + 1",
+          "note": "",
+          "x": 1000,
+          "y": 440,
+          "pages": [],
+          "choices": [],
+          "exits": [],
+          "onEnter": [],
+          "onLeave": [],
+          "operator": "+",
+          "inputA": "node_mumwc3pftu",
+          "inputB": "node_2x0i5j674v"
+        },
+        {
+          "id": "node_yenxwxpm87",
+          "type": "store",
+          "name": "勇气 + 1",
+          "note": "",
+          "x": 1420,
+          "y": 280,
+          "pages": [],
+          "choices": [],
+          "exits": [
+            {
+              "id": "exit_qjvspihkba",
+              "to": "node_5op795yeyk",
+              "condition": null
+            }
+          ],
+          "onEnter": [],
+          "onLeave": [],
+          "variableId": "var_fgjrg4vp1s",
+          "valueInput": "node_rxnaaojdvx"
+        },
+        {
+          "id": "node_ko3dzltr7",
+          "type": "story",
+          "name": "问与不问",
+          "note": "",
+          "x": 760,
+          "y": 80,
+          "pages": [
+            {
+              "id": "page_y5aosyh6ze",
+              "assetId": null,
+              "text": "老人把钥匙放在柜台上：「你想知道这封信是谁写的吗？」",
+              "style": {
+                "bold": false,
+                "italic": false
+              }
+            }
+          ],
+          "choices": [
+            {
+              "id": "choice_4al7bxgrgl",
+              "text": "把钥匙还给他",
+              "exitId": "exit_jcalusbv72",
+              "showCondition": null,
+              "enableCondition": null,
+              "events": []
+            },
+            {
+              "id": "choice_upp8owa9ma",
+              "text": "收下船票离开",
+              "exitId": "exit_9iq9w5sub3",
+              "showCondition": null,
+              "enableCondition": null,
+              "events": []
+            },
+            {
+              "id": "choice_kwyxhkz5w8",
+              "text": "什么也不说",
+              "exitId": "exit_5yrqdjsyd1",
+              "showCondition": null,
+              "enableCondition": null,
+              "events": []
+            }
+          ],
+          "exits": [
+            {
+              "id": "exit_jcalusbv72",
+              "to": "node_5esv4npzmv",
+              "condition": null,
+              "label": "把钥匙还给他"
+            },
+            {
+              "id": "exit_9iq9w5sub3",
+              "to": "node_5esv4npzmv",
+              "condition": null,
+              "label": "收下船票离开"
+            },
+            {
+              "id": "exit_5yrqdjsyd1",
+              "to": "node_5esv4npzmv",
+              "condition": null,
+              "label": "什么也不说"
+            }
+          ],
+          "onEnter": [],
+          "onLeave": [],
+          "groupId": "group_9ic96un8g0"
+        },
+        {
+          "id": "node_5esv4npzmv",
+          "type": "story",
+          "name": "第一章·尾声",
+          "note": "",
+          "x": 2140,
+          "y": 80,
+          "pages": [
+            {
+              "id": "page_2ej6cw0qam",
+              "assetId": null,
+              "text": "雾在凌晨散了一些。你把信和钥匙收进抽屉，窗外传来第一班船的声音。",
+              "style": {
+                "bold": false,
+                "italic": false
+              }
+            },
+            {
+              "id": "page_fvq482p0te",
+              "assetId": null,
+              "text": "不管今晚你问了什么、带走了什么，那盏灯都没有熄。",
+              "style": {
+                "bold": false,
+                "italic": false
+              }
+            }
+          ],
+          "choices": [],
+          "exits": [
+            {
+              "id": "exit_4lct086khe",
+              "to": "node_aaeh53cgz2",
+              "condition": null
+            }
+          ],
+          "onEnter": [],
+          "onLeave": []
+        },
+        {
+          "id": "node_aaeh53cgz2",
+          "type": "chapter",
+          "name": "前往第二章",
+          "note": "",
+          "x": 2480,
+          "y": 80,
+          "pages": [],
+          "choices": [],
+          "exits": [],
+          "onEnter": [],
+          "onLeave": [],
+          "chapterRef": "chap_bc7554gfj8"
+        }
+      ],
+      "groups": [
+        {
+          "id": "group_9ic96un8g0",
+          "name": "书店一幕",
+          "parentId": null,
+          "x": 1760,
+          "y": 80,
+          "entryNodeId": "node_5op795yeyk",
+          "inputs": [
+            {
+              "id": "ip_qeavvivl3q",
+              "label": "书店",
+              "nodeId": "node_5op795yeyk"
+            }
+          ],
+          "outputs": [
+            {
+              "id": "op_lu4gpamjgi",
+              "label": "书店·什么也不问",
+              "nodeId": "node_5op795yeyk",
+              "exitId": "exit_edw3wrul27"
+            },
+            {
+              "id": "op_2u4tqbb3fl",
+              "label": "问与不问·把钥匙还给他",
+              "nodeId": "node_ko3dzltr7",
+              "exitId": "exit_jcalusbv72"
+            },
+            {
+              "id": "op_hkpfe0zsqc",
+              "label": "问与不问·收下船票离开",
+              "nodeId": "node_ko3dzltr7",
+              "exitId": "exit_9iq9w5sub3"
+            },
+            {
+              "id": "op_7rvnz0c8mw",
+              "label": "问与不问·什么也不说",
+              "nodeId": "node_ko3dzltr7",
+              "exitId": "exit_5yrqdjsyd1"
+            }
+          ],
+          "inPos": {
+            "x": 80,
+            "y": 80
+          },
+          "outPos": {
+            "x": 1100,
+            "y": 80
+          }
+        }
+      ],
+      "reroutes": [
+        {
+          "id": "rr_ftumpxm3zx",
+          "exitId": "exit_5uc3kvi1ne",
+          "x": 780,
+          "y": 220,
+          "name": "折点示例"
+        }
+      ]
+    },
+    {
+      "id": "chap_bc7554gfj8",
+      "name": "第二章 · 来信",
+      "intro": "三个月后，第二封信来了，这一次信封上有署名。",
+      "description": "第二封信 → 第二章尾声 → 章节节点进入第三章。",
+      "coverAssetId": null,
+      "entryNodeId": "node_4z3bar97tq",
+      "unlockCondition": null,
+      "nodes": [
+        {
+          "id": "node_4z3bar97tq",
+          "type": "story",
+          "name": "第二封信",
+          "note": "",
+          "x": 80,
+          "y": 80,
+          "pages": [
+            {
+              "id": "page_ehznjdywet",
+              "assetId": null,
+              "text": "三个月后，第二封信来了。这一次，信封上有署名：沈砚。",
+              "style": {
+                "bold": false,
+                "italic": false
+              }
+            },
+            {
+              "id": "page_pnb7z042kd",
+              "assetId": null,
+              "text": "信里说，码头的最后一班船在等一个还带着黄铜钥匙的人。你把两封信叠在一起，忽然明白老人为什么总在雾天写信。",
+              "style": {
+                "bold": false,
+                "italic": false
+              }
+            }
+          ],
+          "choices": [
+            {
+              "id": "choice_l6th9zlr0s",
+              "text": "展开信纸",
+              "exitId": "exit_lnuz1ij9ix",
+              "showCondition": null,
+              "enableCondition": null,
+              "events": []
+            },
+            {
+              "id": "choice_o4etekacwa",
+              "text": "收进抽屉",
+              "exitId": "exit_h66h81fiwc",
+              "showCondition": null,
+              "enableCondition": null,
+              "events": []
+            }
+          ],
+          "exits": [
+            {
+              "id": "exit_lnuz1ij9ix",
+              "to": "node_98zh7erpe6",
+              "condition": null,
+              "label": "展开信纸"
+            },
+            {
+              "id": "exit_h66h81fiwc",
+              "to": "node_98zh7erpe6",
+              "condition": null,
+              "label": "收进抽屉"
+            }
+          ],
+          "onEnter": [],
+          "onLeave": []
+        },
+        {
+          "id": "node_98zh7erpe6",
+          "type": "story",
+          "name": "第二章·尾声",
+          "note": "",
+          "x": 420,
+          "y": 80,
+          "pages": [
+            {
+              "id": "page_99lj6lu1vo",
+              "assetId": null,
+              "text": "你把第二封信读了三遍。窗外的雾薄了一点，码头方向有灯在闪。",
+              "style": {
+                "bold": false,
+                "italic": false
+              }
+            },
+            {
+              "id": "page_d7egi2r8mu",
+              "assetId": null,
+              "text": "不管你把信收进抽屉还是折进口袋，最后一班船都不会等人。",
+              "style": {
+                "bold": false,
+                "italic": false
+              }
+            }
+          ],
+          "choices": [],
+          "exits": [
+            {
+              "id": "exit_1vnquw2qb7",
+              "to": "node_ubg2474prg",
+              "condition": null
+            }
+          ],
+          "onEnter": [],
+          "onLeave": []
+        },
+        {
+          "id": "node_ubg2474prg",
+          "type": "chapter",
+          "name": "前往第三章",
+          "note": "",
+          "x": 760,
+          "y": 80,
+          "pages": [],
+          "choices": [],
+          "exits": [],
+          "onEnter": [],
+          "onLeave": [],
+          "chapterRef": "chap_dlin5jv6w1"
+        }
+      ],
+      "groups": [],
+      "reroutes": []
+    },
+    {
+      "id": "chap_dlin5jv6w1",
+      "name": "第三章 · 码头",
+      "intro": "雾散了一点，码头的灯一盏盏亮起来。",
+      "description": "码头 → 上船 / 留在岸上 → 两个真正的结局。",
+      "coverAssetId": null,
+      "entryNodeId": "node_bhbzdqizsg",
+      "unlockCondition": null,
+      "nodes": [
+        {
+          "id": "node_bhbzdqizsg",
+          "type": "story",
+          "name": "码头",
+          "note": "",
+          "x": 80,
+          "y": 80,
+          "pages": [
+            {
+              "id": "page_yoksvlkpcm",
+              "assetId": null,
+              "text": "雾散了一点，码头的灯一盏盏亮起来。老人站在跳板边，像已经等了很久。",
+              "style": {
+                "bold": false,
+                "italic": false
+              }
+            },
+            {
+              "id": "page_qhfyh332ue",
+              "assetId": null,
+              "text": "「最后一班船。」他把一张旧船票递过来，「上不上，你自己决定。」",
+              "style": {
+                "bold": false,
+                "italic": false
+              }
+            }
+          ],
+          "choices": [
+            {
+              "id": "choice_1mbfe65pvl",
+              "text": "上船",
+              "exitId": "exit_sia5vmxvkx",
+              "showCondition": null,
+              "enableCondition": null,
+              "events": []
+            },
+            {
+              "id": "choice_jh9m3nurq3",
+              "text": "留在岸上",
+              "exitId": "exit_u7e7wur63b",
+              "showCondition": null,
+              "enableCondition": null,
+              "events": []
+            }
+          ],
+          "exits": [
+            {
+              "id": "exit_sia5vmxvkx",
+              "to": "node_eclx9cpis7",
+              "condition": null,
+              "label": "上船"
+            },
+            {
+              "id": "exit_u7e7wur63b",
+              "to": "node_zucwssqb4r",
+              "condition": null,
+              "label": "留在岸上"
+            }
+          ],
+          "onEnter": [],
+          "onLeave": []
+        },
+        {
+          "id": "node_eclx9cpis7",
+          "type": "story",
+          "name": "结局 · 出海",
+          "note": "",
+          "x": 420,
+          "y": 80,
+          "pages": [
+            {
+              "id": "page_6lyb3ehvh6",
+              "assetId": null,
+              "text": "船离开码头，雾在身后合上。你听见岸上的铜铃，隔着水，响了一声。",
+              "style": {
+                "bold": false,
+                "italic": false
+              }
+            }
+          ],
+          "choices": [],
+          "exits": [],
+          "onEnter": [],
+          "onLeave": [],
+          "ending": {
+            "title": "结局一 · 出海",
+            "restartable": true,
+            "backToMenu": true
+          }
+        },
+        {
+          "id": "node_zucwssqb4r",
+          "type": "story",
+          "name": "结局 · 岸上",
+          "note": "",
+          "x": 420,
+          "y": 260,
+          "pages": [
+            {
+              "id": "page_0vy0h8fuhx",
+              "assetId": null,
+              "text": "你留在岸上，看着船灯一点点没入雾里。那封信还在口袋里，像一句没有说完的话。",
+              "style": {
+                "bold": false,
+                "italic": false
+              }
+            }
+          ],
+          "choices": [],
+          "exits": [],
+          "onEnter": [],
+          "onLeave": [],
+          "ending": {
+            "title": "结局二 · 岸上",
+            "restartable": true,
+            "backToMenu": true
+          }
+        }
+      ],
+      "groups": [],
+      "reroutes": []
+    }
+  ],
+  "variables": [
+    {
+      "id": "var_fgjrg4vp1s",
+      "name": "勇气",
+      "tag": "数值",
+      "baseValue": 0,
+      "unit": "点",
+      "group": "状态",
+      "type": "number",
+      "initial": 0,
+      "description": "关键选择会增加"
+    },
+    {
+      "id": "var_dynwvtmanf",
+      "name": "黄铜钥匙",
+      "tag": "物品",
+      "baseValue": 0,
+      "unit": "把",
+      "group": "物品",
+      "type": "number",
+      "initial": 0,
+      "description": "信里夹着的钥匙"
+    }
+  ],
+  "variableGroups": [
+    "状态",
+    "物品"
+  ],
+  "items": [],
+  "theme": {
+    "preset": "gray",
+    "canvas": "#ffffff",
+    "surface": "#ffffff",
+    "ink": "#2a2723",
+    "inkMuted": "#545454",
+    "line": "#d6d6d6",
+    "accent": "#f1975b",
+    "danger": "#a94a42",
+    "nodeStory": "#4f8ef7",
+    "nodeChoice": "#f2a33c",
+    "nodeGroup": "#9b7bf0",
+    "nodeEnding": "#e05a52",
+    "link": "#9b9b9b",
+    "warn": "#a8780a",
+    "ok": "#3f6f4b",
+    "info": "#3f5c6b",
+    "fontFamily": "\"Songti SC\", \"Noto Serif SC\", serif",
+    "baseFontSize": 18,
+    "contentMaxWidth": 680,
+    "lineHeight": 1.9,
+    "blockGap": 18
+  },
+  "settings": {
+    "showPageIndicator": true,
+    "showAuthor": true,
+    "saveSlots": 12
+  },
+  "assets": [],
+  "exportId": "exp_79jqge171f",
+  "ownerId": "u_0c8f8784f1d999e3",
+  "publishedSlug": "exp_79jqge171f"
+}

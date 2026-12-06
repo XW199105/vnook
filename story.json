@@ -4,10 +4,10 @@
   "name": "高新区离谱夜",
   "author": "AI生成",
   "synopsis": "一根乱扔的烟头，一辆顺手\"借\"来的车。陶子和发小徐桑半夜被全城追捕，从桂溪公园一路离谱到九眼桥……",
-  "coverAssetId": "lib_2247d5dc5ad78a47",
+  "coverAssetId": "lib_4c2eeea7b013eabd",
   "startNodeId": "node_8xvsrs2r5i",
   "createdAt": 1796524135744,
-  "updatedAt": 1796524235749,
+  "updatedAt": 1796524813550,
   "chapters": [
     {
       "id": "chap_wv4lur3jy7",
@@ -143,7 +143,7 @@
             },
             {
               "id": "page_e2dwx4sar2",
-              "assetId": "lib_12d1d34ffd55c37f",
+              "assetId": "lib_a84e3eb7657c3163",
               "text": "三米外的保安低头看看杯子，又抬头看看他们。他腰间的对讲机响起了电流声。",
               "style": {
                 "bold": false,
@@ -4306,6 +4306,30 @@
       "bytes": 2145958,
       "createdAt": 1796524218562,
       "hash": "library:lib_12d1d34ffd55c37f",
+      "source": "library"
+    },
+    {
+      "id": "lib_a84e3eb7657c3163",
+      "name": "lib_12d1d34ffd55c37f",
+      "folder": "素材库",
+      "mime": "image/jpeg",
+      "width": 0,
+      "height": 0,
+      "bytes": 199051,
+      "createdAt": 1796524797813,
+      "hash": "library:lib_a84e3eb7657c3163",
+      "source": "library"
+    },
+    {
+      "id": "lib_4c2eeea7b013eabd",
+      "name": "lib_2247d5dc5ad78a47",
+      "folder": "素材库",
+      "mime": "image/jpeg",
+      "width": 0,
+      "height": 0,
+      "bytes": 159763,
+      "createdAt": 1796524806440,
+      "hash": "library:lib_4c2eeea7b013eabd",
       "source": "library"
     }
   ],
